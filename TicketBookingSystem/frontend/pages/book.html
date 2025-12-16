@@ -1,0 +1,27 @@
+<div class="card">
+  <h2>Book Ticket</h2>
+
+  <select id="mode">
+    <option>Bus</option>
+    <option>Train</option>
+  </select>
+
+  <input id="from" placeholder="From">
+  <input id="to" placeholder="To">
+  <input id="date" type="date">
+  <input id="seats" type="number" min="1" placeholder="Seats">
+  <input id="aadhaar" placeholder="Aadhaar (12 digits)" maxlength="12">
+
+  <select id="payment">
+    <option value="">Select Payment</option>
+    <option>UPI</option>
+    <option>Debit Card</option>
+    <option>Credit Card</option>
+    <option>Net Banking</option>
+  </select>
+
+  <p class="center"><b>Total Cost: ₹<span id="cost">0</span></b></p>
+
+  <button class="secondary" onclick="calculateCost()">Calculate Cost</button>
+  <button class="primary" onclick="confirmBooking()">Confirm Booking</button>
+</div>
